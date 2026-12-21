@@ -1,0 +1,6 @@
+{
+  "name": "সবজির ট্রাক — Chanda Truck",
+  "description": "ক্ষেত থেকে কাওরান বাজার: বাংলাদেশের মহাসড়কে চাঁদা, টোল আর যানজট পেরিয়ে সবজি পৌঁছে দেওয়ার মজার ড্রাইভিং গেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
